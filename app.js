@@ -163,7 +163,7 @@ function applyLang() {
 function applyTheme() {
   document.documentElement.setAttribute("data-theme", theme);
   const meta = document.getElementById("themeColorMeta");
-  if (meta) meta.setAttribute("content", theme === "dark" ? "#000000" : "#ffffff");
+  if (meta) meta.setAttribute("content", theme === "dark" ? "#0c0e11" : "#f7f6f3");
 }
 
 document.getElementById("langToggle").addEventListener("click", () => {
