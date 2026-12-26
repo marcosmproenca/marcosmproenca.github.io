@@ -45,6 +45,7 @@ const I18N = {
     "services.s6Desc": "Organização de ativos no NetBox e automação de tarefas recorrentes com Ansible e AWX em ambientes com dezenas ou milhares de hosts.",
     "exp.title": "Experiência e formação",
     "exp.r1Role": "Analista de TI Sênior",
+    "exp.r1Date": "2024 – Presente",
     "exp.r1Sector": "Tecnologia e Segurança Eletrônica",
     "exp.r1Desc": "Automação e inventário de mais de 15.000 ativos com NetBox e AWX/Ansible, monitoramento com Zabbix e Grafana, Docker, rotinas de backup e scripts em Python e PowerShell.",
     "exp.r2Role": "Analista de Infraestrutura Field",
@@ -60,6 +61,8 @@ const I18N = {
     "edu.title": "Formação",
     "edu.degree": "Bacharelado em Ciência da Computação",
     "cert.title": "Certificações",
+    "cert.c2": "Treinamento SAP ABAP, HR/HCM, PP, SD e MM",
+    "cert.c3": "Gestão de Equipes Virtuais",
     "contact.title": "Contato",
     "contact.subtitle": "Prefiro comunicação por texto (e-mail, WhatsApp ou LinkedIn). Me envie o problema ou o objetivo do projeto e retorno com prazo e estimativa."
   },
@@ -109,6 +112,7 @@ const I18N = {
     "services.s6Desc": "Asset tracking in NetBox and automated recurring tasks with Ansible and AWX for small or large fleets.",
     "exp.title": "Experience and education",
     "exp.r1Role": "Senior IT Analyst",
+    "exp.r1Date": "2024 – Present",
     "exp.r1Sector": "Technology and Security Systems",
     "exp.r1Desc": "Automation and inventory for 15,000+ assets with NetBox and AWX/Ansible, Zabbix and Grafana monitoring, Docker, backup routines, and Python/PowerShell scripts.",
     "exp.r2Role": "Field Infrastructure Analyst",
@@ -124,6 +128,8 @@ const I18N = {
     "edu.title": "Education",
     "edu.degree": "B.Sc. in Computer Science",
     "cert.title": "Certifications",
+    "cert.c2": "SAP ABAP, HR/HCM, PP, SD & MM Training",
+    "cert.c3": "Virtual Team Management",
     "contact.title": "Contact",
     "contact.subtitle": "Written communication works best (email, WhatsApp, or LinkedIn). Send the problem or project goal and I will reply with timeline and estimate."
   }
