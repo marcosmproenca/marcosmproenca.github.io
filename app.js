@@ -142,8 +142,12 @@ function showToast(msg) {
 
 function applyLang() {
   document.documentElement.lang = lang;
-  document.getElementById("langToggle").textContent = lang === "pt-BR" ? "EN" : "PT";
-  document.getElementById("themeToggle").textContent = lang === "pt-BR" ? "Tema" : "Theme";
+  const langToggle = document.getElementById("langToggle");
+  const themeToggle = document.getElementById("themeToggle");
+  langToggle.textContent = lang === "pt-BR" ? "EN" : "PT";
+  langToggle.setAttribute("aria-label", lang === "pt-BR" ? "Switch to English" : "Mudar para Português");
+  themeToggle.textContent = lang === "pt-BR" ? "Tema" : "Theme";
+  themeToggle.setAttribute("aria-label", lang === "pt-BR" ? "Alternar tema" : "Toggle theme");
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const val = I18N[lang][el.dataset.i18n];
     if (val) el.textContent = val;
@@ -152,6 +156,8 @@ function applyLang() {
 
 function applyTheme() {
   document.documentElement.setAttribute("data-theme", theme);
+  const meta = document.getElementById("themeColorMeta");
+  if (meta) meta.setAttribute("content", theme === "dark" ? "#000000" : "#ffffff");
 }
 
 document.getElementById("langToggle").addEventListener("click", () => {
