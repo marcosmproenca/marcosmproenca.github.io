@@ -3,321 +3,231 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Marcos Proença — AIOps &amp; Automation Engineer</title>
-  <meta name="description" content="Portfólio de Marcos Proença — AIOps & Automation Engineer com 7+ anos em infraestrutura crítica, Python, LLM Agents, NetBox, AWX/Ansible, Docker, Zabbix e Linux." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' fill='%2322d3ee' font-family='monospace' font-size='28' font-weight='700'%3EMP%3C/text%3E%3C/svg%3E" />
+  <title>Marcos Proença — Infraestrutura, Automação e Web</title>
+  <meta name="description" content="Portfólio de Marcos Proença. Automação com Python, Linux, redes, monitoramento, Docker, integrações e sites." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111827'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' fill='%23e5e7eb' font-family='sans-serif' font-size='26' font-weight='700'%3EMP%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="grid-bg" aria-hidden="true"></div>
-
   <header class="topbar">
     <div class="container topbar-inner">
-      <a href="#top" class="brand">
-        <span class="brand-prompt">&gt;_</span>
-        <span>marcos.proenca</span>
-      </a>
+      <a href="#top" class="brand">Marcos Proença</a>
 
       <nav class="nav" aria-label="Navegação">
+        <a href="#projects" data-i18n="nav.projects">Projetos</a>
         <a href="#services" data-i18n="nav.services">Serviços</a>
-        <a href="#cases" data-i18n="nav.cases">Arquiteturas</a>
-        <a href="#stack" data-i18n="nav.stack">Stack</a>
         <a href="#experience" data-i18n="nav.experience">Experiência</a>
         <a href="#contact" data-i18n="nav.contact">Contato</a>
       </nav>
 
       <div class="topbar-actions">
         <button class="icon-btn" id="langToggle" title="Switch language">EN</button>
-        <button class="icon-btn" id="themeToggle" title="Toggle theme" aria-label="Alternar tema">◐</button>
-        <a href="#contact" class="btn btn-primary btn-sm" data-i18n="nav.hire">Disponível</a>
+        <button class="icon-btn" id="themeToggle" title="Toggle theme" aria-label="Alternar tema">Tema</button>
       </div>
     </div>
   </header>
 
   <main id="top" class="container">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-left">
-        <div class="status-pill">
-          <span class="pulse-dot"></span>
-          <span data-i18n="hero.availability">Disponível para projetos remotos &amp; contratos (PT/EN assíncrono)</span>
-        </div>
+    <!-- INTRO -->
+    <section class="intro">
+      <p class="eyebrow" data-i18n="intro.location">Curitiba, PR • Trabalho remoto</p>
+      <h1 data-i18n="intro.title">Infraestrutura, automação e sistemas práticos.</h1>
+      <p class="lead" data-i18n="intro.summary">
+        Sou Marcos Proença. Tenho mais de 7 anos trabalhando com servidores, redes, monitoramento e automação em ambientes corporativos. Atendo desde entregas diretas — sites, formulários, integrações e scripts — até implantação de inventário, backup e observabilidade para equipes de TI.
+      </p>
 
-        <h1>Marcos Proença</h1>
-        <p class="hero-role" data-i18n="hero.role">
-          Automation, AIOps &amp; Cloud Engineer <span class="sep">|</span> Python, n8n, LLM Agents, Docker, Ansible &amp; Web
-        </p>
-        <p class="hero-summary" data-i18n="hero.summary">
-          Resolvo problemas práticos com <strong>automação, IA aplicada e infraestrutura</strong> — desde entregas rápidas (sites, bots, integrações e dashboards) até projetos corporativos em escala (<strong>15.000+ ativos</strong> com Python, NetBox, AWX, Zabbix e Docker).
-        </p>
-
-        <div class="hero-cta">
-          <a href="#contact" class="btn btn-primary" data-i18n="hero.ctaPrimary">Falar sobre um projeto</a>
-          <a href="#cases" class="btn btn-secondary" data-i18n="hero.ctaSecondary">Ver arquiteturas</a>
-          <a href="https://github.com/marcosmproenca" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/marcosdeproenca/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn ↗</a>
-        </div>
+      <div class="intro-actions">
+        <a href="#contact" class="btn btn-primary" data-i18n="intro.ctaPrimary">Entrar em contato</a>
+        <a href="#projects" class="btn btn-secondary" data-i18n="intro.ctaSecondary">Ver projetos no GitHub</a>
+        <a href="https://github.com/marcosmproenca" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+        <a href="https://www.linkedin.com/in/marcosdeproenca/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn</a>
       </div>
 
-      <div class="terminal card">
-        <div class="terminal-bar">
-          <span class="dot red"></span>
-          <span class="dot yellow"></span>
-          <span class="dot green"></span>
-          <span class="terminal-title">marcos@aiops:~</span>
+      <dl class="facts">
+        <div>
+          <dt data-i18n="facts.k1">Experiência</dt>
+          <dd data-i18n="facts.v1">7+ anos em produção</dd>
         </div>
-        <pre class="terminal-body"><code><span class="t-cmd">$ whoami</span>
-marcos_proenca — AIOps &amp; Automation Engineer (BR)
-
-<span class="t-cmd">$ cat focus.json</span>
-{
-  <span class="t-key">"scale"</span>: <span class="t-str">"15,000+ managed assets"</span>,
-  <span class="t-key">"experience"</span>: <span class="t-str">"7+ years in production"</span>,
-  <span class="t-key">"core"</span>: [<span class="t-str">"Python"</span>, <span class="t-str">"LLM Agents"</span>, <span class="t-str">"Ansible/AWX"</span>],
-  <span class="t-key">"observability"</span>: [<span class="t-str">"Zabbix"</span>, <span class="t-str">"Grafana"</span>, <span class="t-str">"NetBox"</span>],
-  <span class="t-key">"mode"</span>: <span class="t-str">"Async-friendly (EN/PT)"</span>
-}
-
-<span class="t-cmd">$ status</span>
-<span class="t-ok">✔ Ready for freelance, consulting &amp; AIOps roles</span></code></pre>
-      </div>
+        <div>
+          <dt data-i18n="facts.k2">Escala</dt>
+          <dd data-i18n="facts.v2">15.000+ ativos gerenciados</dd>
+        </div>
+        <div>
+          <dt data-i18n="facts.k3">Idiomas</dt>
+          <dd data-i18n="facts.v3">Português e Inglês (escrita/leitura)</dd>
+        </div>
+        <div>
+          <dt data-i18n="facts.k4">Atuação</dt>
+          <dd data-i18n="facts.v4">Projetos fechados ou contratos</dd>
+        </div>
+      </dl>
     </section>
 
-    <!-- IMPACT METRICS -->
-    <section class="metrics">
-      <div class="metric card">
-        <strong>15.000+</strong>
-        <span data-i18n="metrics.assets">Ativos mapeados e automatizados (NetBox + AWX)</span>
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <h2 data-i18n="projects.title">Projetos</h2>
+        <p data-i18n="projects.subtitle">Código público, direto ao ponto e com testes automatizados no GitHub.</p>
       </div>
-      <div class="metric card">
-        <strong>7+ anos</strong>
-        <span data-i18n="metrics.years">Experiência em infraestrutura crítica, Data Center e AIOps</span>
-      </div>
-      <div class="metric card">
-        <strong>Python + AI</strong>
-        <span data-i18n="metrics.ai">Automação de logs, auditoria de falhas e agentes LLM</span>
-      </div>
-      <div class="metric card">
-        <strong>Async Ready</strong>
-        <span data-i18n="metrics.async">Comunicação clara por texto em PT-BR e Inglês</span>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-top">
+            <h3>backup-verify</h3>
+            <span class="lang-tag">Python</span>
+          </div>
+          <p data-i18n="projects.p1">
+            Verifica se arquivos de backup existem, estão dentro da idade e do tamanho esperados, abrem sem erro (.tar.gz e .zip) e batem com o hash SHA-256. Dispara aviso por webhook quando algo falha.
+          </p>
+          <a href="https://github.com/marcosmproenca/backup-verify" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>netbox-csv-sync</h3>
+            <span class="lang-tag">Python</span>
+          </div>
+          <p data-i18n="projects.p2">
+            Lê planilhas CSV de equipamentos, valida IPs e duplicidades, mostra alterações com --dry-run, gera inventário YAML para Ansible e sincroniza registros com a API do NetBox.
+          </p>
+          <a href="https://github.com/marcosmproenca/netbox-csv-sync" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>log-triage</h3>
+            <span class="lang-tag">Python</span>
+          </div>
+          <p data-i18n="projects.p3">
+            Analisa logs de Linux, Nginx, Docker e Zabbix, agrupa falhas conhecidas (falta de memória, disco cheio, queda de agente, 5xx, SSH e certificados) e gera relatório em Markdown ou JSON.
+          </p>
+          <a href="https://github.com/marcosmproenca/log-triage" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>site-comercial-base</h3>
+            <span class="lang-tag">HTML / CSS / JS</span>
+          </div>
+          <p data-i18n="projects.p4">
+            Modelo leve de site para negócios locais e prestadores de serviço, com textos centralizados em um único arquivo, formulário pronto para webhook e link direto para WhatsApp.
+          </p>
+          <a href="https://github.com/marcosmproenca/site-comercial-base" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
+        </article>
       </div>
     </section>
 
     <!-- SERVICES -->
     <section id="services" class="section">
       <div class="section-head">
-        <span class="eyebrow" data-i18n="services.eyebrow">SERVIÇOS</span>
-        <h2 data-i18n="services.title">Do ajuste rápido ao projeto em escala</h2>
-        <p data-i18n="services.subtitle">Entrega direta e objetiva — desde automações simples e sites até infraestrutura corporativa e AIOps.</p>
+        <h2 data-i18n="services.title">Serviços</h2>
+        <p data-i18n="services.subtitle">Escopo claro antes de começar, comunicação direta por escrito e entrega testada.</p>
       </div>
 
-      <div class="cards-grid cols-3">
-        <article class="card service-card">
-          <div class="card-tag">Quick Win • Web</div>
-          <h3 data-i18n="services.s5Title">Landing Pages &amp; Sites Profissionais</h3>
-          <p data-i18n="services.s5Desc">Sites rápidos, responsivos e prontos para captar clientes (portfólios, páginas de serviço, formulários e deploy grátis em GitHub Pages/Vercel).</p>
-          <div class="service-tier" data-i18n="services.tFast">Entrega rápida • Escopo fechado</div>
+      <div class="grid-3">
+        <article class="card">
+          <h3 data-i18n="services.s1Title">Sites e formulários</h3>
+          <p data-i18n="services.s1Desc">Páginas comerciais, portfólios e formulários de contato ligados a e-mail, planilha ou WhatsApp, hospedados sem custo de servidor.</p>
         </article>
 
-        <article class="card service-card">
-          <div class="card-tag">Quick Win • Automation</div>
-          <h3 data-i18n="services.s6Title">Automações, Bots &amp; Integrações</h3>
-          <p data-i18n="services.s6Desc">Fluxos com n8n, Make, Python e APIs REST conectando formulários, planilhas, e-mail, Slack, Telegram, WhatsApp e CRMs.</p>
-          <div class="service-tier" data-i18n="services.tFast">Entrega rápida • Escopo fechado</div>
+        <article class="card">
+          <h3 data-i18n="services.s2Title">Automações e integrações</h3>
+          <p data-i18n="services.s2Desc">Conexão entre formulários, planilhas, CRM, Slack, Telegram e APIs usando Python, webhooks, n8n ou Make para cortar tarefa repetitiva.</p>
         </article>
 
-        <article class="card service-card">
-          <div class="card-tag">Quick Win • Data</div>
-          <h3 data-i18n="services.s7Title">Dashboards, Scripts &amp; Relatórios</h3>
-          <p data-i18n="services.s7Desc">Automação de planilhas, ETL simples em Python/SQL e painéis em Power BI ou Grafana para acompanhar KPIs e SLAs sem trabalho manual.</p>
-          <div class="service-tier" data-i18n="services.tFast">Entrega rápida • Escopo fechado</div>
+        <article class="card">
+          <h3 data-i18n="services.s3Title">Relatórios e painéis</h3>
+          <p data-i18n="services.s3Desc">Scripts para limpar e consolidar dados (Python/SQL) e painéis em Power BI ou Grafana para acompanhar indicadores e SLAs.</p>
         </article>
 
-        <article class="card service-card">
-          <div class="card-tag">AI &amp; LLMs</div>
-          <h3 data-i18n="services.s1Title">Fluxos com IA &amp; Agentes LLM</h3>
-          <p data-i18n="services.s1Desc">Triagem automática de e-mails, tickets e logs, resumos executivos, RAG e assistentes internos usando OpenAI, Gemini, Claude ou Ollama.</p>
-          <div class="service-tier" data-i18n="services.tMid">Projeto sob medida</div>
+        <article class="card">
+          <h3 data-i18n="services.s4Title">Backup e monitoramento</h3>
+          <p data-i18n="services.s4Desc">Rotinas de backup com checagem de integridade, coleta de logs e monitoramento com Zabbix, proxies e alertas objetivos.</p>
         </article>
 
-        <article class="card service-card">
-          <div class="card-tag">Cloud &amp; DevOps</div>
-          <h3 data-i18n="services.s4Title">Docker, Linux, CI/CD &amp; Backups</h3>
-          <p data-i18n="services.s4Desc">Deploy de serviços em Docker/VPS, pipelines GitHub Actions, hardening básico, scripts Bash/PowerShell e rotinas confiáveis de backup.</p>
-          <div class="service-tier" data-i18n="services.tMid">Projeto sob medida</div>
+        <article class="card">
+          <h3 data-i18n="services.s5Title">Servidores, Docker e redes</h3>
+          <p data-i18n="services.s5Desc">Configuração de servidores Linux/Windows, serviços em Docker, VPN, Cisco, Fortinet, rotinas com GitHub Actions e documentação.</p>
         </article>
 
-        <article class="card service-card">
-          <div class="card-tag">Enterprise • AIOps</div>
-          <h3 data-i18n="services.s2Title">NetBox, Ansible/AWX &amp; Zabbix</h3>
-          <p data-i18n="services.s2Desc">Inventário como Source of Truth, playbooks de provisionamento e monitoramento distribuído (Zabbix Central/Proxies + Grafana).</p>
-          <div class="service-tier" data-i18n="services.tEnt">Consultoria &amp; Implantação</div>
+        <article class="card">
+          <h3 data-i18n="services.s6Title">Inventário e Ansible/NetBox</h3>
+          <p data-i18n="services.s6Desc">Organização de ativos no NetBox e automação de tarefas recorrentes com Ansible e AWX em ambientes com dezenas ou milhares de hosts.</p>
         </article>
-      </div>
-    </section>
-
-    <!-- CASE STUDIES / ARCHITECTURES -->
-    <section id="cases" class="section">
-      <div class="section-head">
-        <span class="eyebrow" data-i18n="cases.eyebrow">ARQUITETURAS &amp; CASOS EM PRODUÇÃO</span>
-        <h2 data-i18n="cases.title">Problemas reais resolvidos em escala</h2>
-      </div>
-
-      <div class="cards-grid cols-2">
-        <article class="card case-card">
-          <div class="case-meta">
-            <span class="badge">15.000+ ativos</span>
-            <span class="muted" data-i18n="cases.sector1">Operação Corporativa</span>
-          </div>
-          <h3 data-i18n="cases.c1Title">Inventário &amp; Orquestração (NetBox + AWX)</h3>
-          <p data-i18n="cases.c1Desc">Mapeamento completo de mais de 15.000 ativos de rede e infraestrutura no NetBox como Source of Truth, integrado ao AWX (Ansible) para provisionamento automatizado e rotinas N3 com controle centralizado de credenciais.</p>
-          <div class="chips">
-            <span>NetBox</span><span>Ansible</span><span>AWX</span><span>Python</span><span>Linux</span>
-          </div>
-        </article>
-
-        <article class="card case-card">
-          <div class="case-meta">
-            <span class="badge">Proactive Ops</span>
-            <span class="muted" data-i18n="cases.sector2">Infraestrutura Crítica</span>
-          </div>
-          <h3 data-i18n="cases.c2Title">Observabilidade Distribuída</h3>
-          <p data-i18n="cases.c2Desc">Implantação e padronização de Zabbix Central com Zabbix Proxies e agentes em VMs, correlacionando métricas e alertas em painéis Grafana para detecção proativa e menor tempo de resposta.</p>
-          <div class="chips">
-            <span>Zabbix</span><span>Zabbix Proxy</span><span>Grafana</span><span>VMware</span><span>Proxmox</span>
-          </div>
-        </article>
-
-        <article class="card case-card">
-          <div class="case-meta">
-            <span class="badge">AI Applied</span>
-            <span class="muted">AIOps</span>
-          </div>
-          <h3 data-i18n="cases.c3Title">Diagnóstico Automatizado de Logs com LLMs</h3>
-          <p data-i18n="cases.c3Desc">Desenvolvimento de scripts em Python/PowerShell e fluxos com LLMs e agentes para análise automatizada de logs, auditoria de falhas e aceleração de diagnósticos operacionais.</p>
-          <div class="chips">
-            <span>Python</span><span>LLM Agents</span><span>PowerShell</span><span>Log Analysis</span>
-          </div>
-        </article>
-
-        <article class="card case-card">
-          <div class="case-meta">
-            <span class="badge">High Availability</span>
-            <span class="muted">Confiabilidade</span>
-          </div>
-          <h3 data-i18n="cases.c4Title">Automação de Backups &amp; Coleta de Logs</h3>
-          <p data-i18n="cases.c4Desc">Automação de coleta de logs e rotinas de backup de sistemas críticos (Axxon VMS, Issabel/Asterisk, servidores Linux e Windows), reduzindo risco operacional e esforço manual.</p>
-          <div class="chips">
-            <span>Docker</span><span>Bash</span><span>Backup Ops</span><span>Asterisk/Issabel</span><span>Axxon VMS</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- STACK -->
-    <section id="stack" class="section">
-      <div class="section-head">
-        <span class="eyebrow" data-i18n="stack.eyebrow">COMPETÊNCIAS TÉCNICAS</span>
-        <h2 data-i18n="stack.title">Stack principal</h2>
-      </div>
-
-      <div class="stack-grid">
-        <div class="card stack-box">
-          <h3 data-i18n="stack.g1">IA, Automação &amp; APIs</h3>
-          <div class="chips">
-            <span>Python</span><span>n8n</span><span>Make</span><span>LLM Agents</span><span>OpenAI / Gemini / Ollama</span><span>RAG</span><span>FastAPI</span><span>REST APIs</span><span>Webhooks</span>
-          </div>
-        </div>
-        <div class="card stack-box">
-          <h3 data-i18n="stack.g2">Cloud, IaC &amp; Containers</h3>
-          <div class="chips">
-            <span>Docker</span><span>Ansible / AWX</span><span>Linux</span><span>GitHub Actions</span><span>Terraform</span><span>AWS / Cloud</span><span>Windows Server</span><span>Bash / PowerShell</span>
-          </div>
-        </div>
-        <div class="card stack-box">
-          <h3 data-i18n="stack.g3">Dados, Web &amp; Observabilidade</h3>
-          <div class="chips">
-            <span>Zabbix</span><span>Grafana</span><span>NetBox</span><span>Power BI</span><span>PostgreSQL</span><span>Redis</span><span>HTML / CSS / JS</span><span>ITIL</span>
-          </div>
-        </div>
-        <div class="card stack-box">
-          <h3 data-i18n="stack.g4">Infra, Redes &amp; Identidade</h3>
-          <div class="chips">
-            <span>VMware</span><span>Hyper-V</span><span>Proxmox</span><span>Azure AD / M365</span><span>Cisco</span><span>Fortinet</span><span>LAN/WAN/VPN</span>
-          </div>
-        </div>
       </div>
     </section>
 
     <!-- EXPERIENCE -->
     <section id="experience" class="section">
       <div class="section-head">
-        <span class="eyebrow" data-i18n="exp.eyebrow">TRAJETÓRIA</span>
-        <h2 data-i18n="exp.title">Experiência, formação &amp; certificações</h2>
+        <h2 data-i18n="exp.title">Experiência e formação</h2>
       </div>
 
       <div class="exp-layout">
         <div class="timeline">
-          <div class="timeline-item card">
+          <article class="timeline-item">
             <div class="tl-head">
-              <h3 data-i18n="exp.helperRole">Analista de TI Sênior</h3>
+              <h3 data-i18n="exp.r1Role">Analista de TI Sênior</h3>
               <span class="tl-date">2024 – Presente</span>
             </div>
-            <div class="tl-role" data-i18n="exp.helperSector">Tecnologia &amp; Segurança Eletrônica</div>
-            <p class="muted" data-i18n="exp.helperDesc">AIOps e automação de 15.000+ ativos com NetBox, AWX/Ansible, Zabbix, Docker e LLMs/Python.</p>
-          </div>
+            <p class="tl-sector" data-i18n="exp.r1Sector">Tecnologia e Segurança Eletrônica</p>
+            <p class="muted" data-i18n="exp.r1Desc">Automação e inventário de mais de 15.000 ativos com NetBox e AWX/Ansible, monitoramento com Zabbix e Grafana, Docker, rotinas de backup e scripts em Python e PowerShell.</p>
+          </article>
 
-          <div class="timeline-item card">
+          <article class="timeline-item">
             <div class="tl-head">
-              <h3 data-i18n="exp.findupRole">Analista de Infraestrutura Field</h3>
+              <h3 data-i18n="exp.r2Role">Analista de Infraestrutura Field</h3>
               <span class="tl-date">2023 – 2024</span>
             </div>
-            <div class="tl-role" data-i18n="exp.findupSector">Serviços de TI Multi-cliente</div>
-            <p class="muted" data-i18n="exp.findupDesc">Troubleshooting em redes LAN/WAN/VPN, Windows Server, Cisco, Fortinet e telefonia IP.</p>
-          </div>
+            <p class="tl-sector" data-i18n="exp.r2Sector">Serviços de TI Multi-cliente</p>
+            <p class="muted" data-i18n="exp.r2Desc">Atendimento e diagnóstico em redes LAN/WAN/VPN, Windows Server, roteadores Cisco, firewalls Fortinet e telefonia IP.</p>
+          </article>
 
-          <div class="timeline-item card">
+          <article class="timeline-item">
             <div class="tl-head">
-              <h3 data-i18n="exp.cirionRole">Técnico de Data Center</h3>
+              <h3 data-i18n="exp.r3Role">Técnico de Data Center</h3>
               <span class="tl-date">2024</span>
             </div>
-            <div class="tl-role" data-i18n="exp.cirionSector">Infraestrutura de Missão Crítica</div>
-            <p class="muted" data-i18n="exp.cirionDesc">Operação de servidores, storages, segurança física/lógica e expansão de capacidade.</p>
-          </div>
+            <p class="tl-sector" data-i18n="exp.r3Sector">Infraestrutura de Missão Crítica</p>
+            <p class="muted" data-i18n="exp.r3Desc">Operação de servidores e storages, rotinas de segurança física e lógica e apoio em expansão de capacidade.</p>
+          </article>
 
-          <div class="timeline-item card">
+          <article class="timeline-item">
             <div class="tl-head">
-              <h3 data-i18n="exp.qualityRole">Analista de Processos de TI</h3>
+              <h3 data-i18n="exp.r4Role">Analista de Processos de TI</h3>
               <span class="tl-date">2019 – 2023</span>
             </div>
-            <div class="tl-role" data-i18n="exp.qualitySector">Operações Corporativas de TI</div>
-            <p class="muted" data-i18n="exp.qualityDesc">KPIs/SLAs no Power BI, runbooks, ITIL, Active Directory e suporte corporativo (SAP/Citrix).</p>
-          </div>
+            <p class="tl-sector" data-i18n="exp.r4Sector">Operações Corporativas de TI</p>
+            <p class="muted" data-i18n="exp.r4Desc">Indicadores e SLAs no Power BI, documentação operacional (runbooks), ITIL, Active Directory e suporte corporativo (SAP/Citrix).</p>
+          </article>
         </div>
 
-        <aside class="exp-aside">
+        <aside class="aside-stack">
           <div class="card">
-            <h3 data-i18n="edu.title">Formação</h3>
-            <p><strong>Estácio</strong></p>
-            <p class="muted" data-i18n="edu.degree">Bacharelado em Ciência da Computação</p>
-          </div>
-
-          <div class="card">
-            <h3 data-i18n="cert.title">Certificações &amp; Cursos</h3>
-            <ul class="clean-list">
-              <li>DHSE-Pro — Dahua Technology Security Expert</li>
-              <li>DHSP — Dahua Technology Security Professional</li>
-              <li>DHSA — Dahua Technology Security Associate</li>
-              <li>Treinamento SAP ABAP, HR/HCM, PP, SD e MM</li>
-              <li>Gestão de Equipes Virtuais</li>
+            <h3 data-i18n="stack.title">Tecnologias</h3>
+            <ul class="plain-list">
+              <li>Python, Bash, PowerShell, SQL</li>
+              <li>HTML, CSS, JavaScript, REST APIs</li>
+              <li>n8n, Make, GitHub Actions</li>
+              <li>Linux, Windows Server, Docker</li>
+              <li>Ansible / AWX, NetBox, Terraform</li>
+              <li>Zabbix, Grafana, Power BI</li>
+              <li>VMware, Hyper-V, Proxmox</li>
+              <li>Azure AD / M365, Cisco, Fortinet</li>
             </ul>
           </div>
 
           <div class="card">
-            <h3 data-i18n="lang.title">Idiomas</h3>
-            <ul class="clean-list">
-              <li data-i18n="lang.pt">Português — Nativo</li>
-              <li data-i18n="lang.en">Inglês — Professional Working (leitura/escrita)</li>
+            <h3 data-i18n="edu.title">Formação</h3>
+            <p>Estácio — <span data-i18n="edu.degree">Bacharelado em Ciência da Computação</span></p>
+          </div>
+
+          <div class="card">
+            <h3 data-i18n="cert.title">Certificações</h3>
+            <ul class="plain-list">
+              <li>Dahua DHSE-Pro / DHSP / DHSA</li>
+              <li>Treinamento SAP ABAP, HR/HCM, PP, SD e MM</li>
+              <li>Gestão de Equipes Virtuais</li>
             </ul>
           </div>
         </aside>
@@ -326,17 +236,13 @@ marcos_proenca — AIOps &amp; Automation Engineer (BR)
 
     <!-- CONTACT -->
     <section id="contact" class="section">
-      <div class="card contact-box">
+      <div class="contact-card">
         <div>
-          <span class="eyebrow" data-i18n="contact.eyebrow">CONTATO</span>
-          <h2 data-i18n="contact.title">Vamos automatizar sua operação?</h2>
-          <p class="muted" data-i18n="contact.subtitle">Preferência por contato assíncrono (e-mail, WhatsApp, LinkedIn ou GitHub). Respondo rápido com escopo técnico e proposta clara.</p>
+          <h2 data-i18n="contact.title">Contato</h2>
+          <p class="muted" data-i18n="contact.subtitle">Prefiro comunicação por texto (e-mail, WhatsApp ou LinkedIn). Me envie o problema ou o objetivo do projeto e retorno com prazo e estimativa.</p>
         </div>
-
-        <div class="contact-links">
-          <button class="btn btn-primary" id="copyEmailBtn">
-            <span id="copyEmailLabel">marcosm.proenca@icloud.com</span>
-          </button>
+        <div class="contact-actions">
+          <button class="btn btn-primary" id="copyEmailBtn">marcosm.proenca@icloud.com</button>
           <a href="https://wa.me/5541988034675" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp</a>
           <a href="https://www.linkedin.com/in/marcosdeproenca/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
           <a href="https://github.com/marcosmproenca" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
@@ -347,8 +253,8 @@ marcos_proenca — AIOps &amp; Automation Engineer (BR)
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>© 2026 Marcos Proença — AIOps &amp; Automation Engineer</span>
-      <span class="muted small" data-i18n="footer.note">Curitiba, PR • Remoto Global</span>
+      <span>Marcos Proença</span>
+      <span class="muted">marcosmproenca.github.io</span>
     </div>
   </footer>
 
