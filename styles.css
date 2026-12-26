@@ -252,6 +252,15 @@ p { margin: 0; }
   padding: 2px 7px;
   white-space: nowrap;
 }
+.card-links {
+  margin-top: auto;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.card-links .text-link {
+  margin-top: 0;
+}
 .text-link {
   margin-top: auto;
   color: var(--accent);
