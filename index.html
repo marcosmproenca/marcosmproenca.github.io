@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Marcos Proença — Infraestrutura, Automação e Web</title>
   <meta name="description" content="Portfólio de Marcos Proença. Automação com Python, Linux, redes, monitoramento, Docker, integrações e sites." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111827'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' fill='%23e5e7eb' font-family='sans-serif' font-size='26' font-weight='700'%3EMP%3C/text%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#000000" id="themeColorMeta" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' fill='%23f5f5f7' font-family='-apple-system,sans-serif' font-size='25' font-weight='600' letter-spacing='-1'%3EMP%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -21,290 +22,320 @@
       </nav>
 
       <div class="topbar-actions">
-        <button class="icon-btn" id="langToggle" title="Switch language">EN</button>
-        <button class="icon-btn" id="themeToggle" title="Toggle theme" aria-label="Alternar tema">Tema</button>
+        <button type="button" class="pill-toggle" id="langToggle" title="Switch language" aria-label="Switch language">EN</button>
+        <button type="button" class="pill-toggle" id="themeToggle" title="Toggle theme" aria-label="Alternar tema">Tema</button>
       </div>
     </div>
   </header>
 
-  <main id="top" class="container">
-    <!-- INTRO -->
-    <section class="intro">
-      <p class="eyebrow" data-i18n="intro.location">Curitiba, PR • Trabalho remoto</p>
-      <h1 data-i18n="intro.title">Infraestrutura, automação e sistemas práticos.</h1>
-      <p class="lead" data-i18n="intro.summary">
-        Sou Marcos Proença. Tenho mais de 7 anos trabalhando com servidores, redes, monitoramento e automação em ambientes corporativos. Atendo desde entregas diretas — sites, formulários, integrações e scripts — até implantação de inventário, backup e observabilidade para equipes de TI.
-      </p>
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero-band">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="intro.location">Curitiba, PR • Trabalho remoto</p>
+          <h1 data-i18n="intro.title">Infraestrutura, automação e sistemas práticos.</h1>
+          <p class="lead" data-i18n="intro.summary">
+            Sou Marcos Proença. Tenho mais de 7 anos trabalhando com servidores, redes, monitoramento e automação em ambientes corporativos. Atendo desde entregas diretas — sites, formulários, integrações e scripts — até implantação de inventário, backup e observabilidade para equipes de TI.
+          </p>
 
-      <div class="intro-actions">
-        <a href="#contact" class="btn btn-primary" data-i18n="intro.ctaPrimary">Entrar em contato</a>
-        <a href="#projects" class="btn btn-secondary" data-i18n="intro.ctaSecondary">Ver projetos no GitHub</a>
-        <a href="https://github.com/marcosmproenca" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
-        <a href="https://www.linkedin.com/in/marcosdeproenca/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn</a>
-      </div>
-
-      <dl class="facts">
-        <div>
-          <dt data-i18n="facts.k1">Experiência</dt>
-          <dd data-i18n="facts.v1">7+ anos em produção</dd>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary" data-i18n="intro.ctaPrimary">Entrar em contato</a>
+            <a href="#projects" class="btn btn-secondary" data-i18n="intro.ctaSecondary">Ver projetos no GitHub</a>
+            <a href="https://github.com/marcosmproenca" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+            <a href="https://www.linkedin.com/in/marcosdeproenca/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn</a>
+          </div>
         </div>
-        <div>
-          <dt data-i18n="facts.k2">Escala</dt>
-          <dd data-i18n="facts.v2">15.000+ ativos gerenciados</dd>
+
+        <div class="hero-media" aria-hidden="true">
+          <img src="hero-studio.jpg" alt="" width="1344" height="756" loading="eager" decoding="async" />
         </div>
-        <div>
-          <dt data-i18n="facts.k3">Idiomas</dt>
-          <dd data-i18n="facts.v3">Português e Inglês (escrita/leitura)</dd>
-        </div>
-        <div>
-          <dt data-i18n="facts.k4">Atuação</dt>
-          <dd data-i18n="facts.v4">Projetos fechados ou contratos</dd>
-        </div>
-      </dl>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="section">
-      <div class="section-head">
-        <h2 data-i18n="projects.title">Projetos</h2>
-        <p data-i18n="projects.subtitle">Código público, direto ao ponto e com testes automatizados no GitHub.</p>
-      </div>
-
-      <div class="grid-2">
-        <article class="card">
-          <div class="card-top">
-            <h3>backup-verify</h3>
-            <span class="lang-tag">Python</span>
-          </div>
-          <p data-i18n="projects.p1">
-            Verifica se arquivos de backup existem, estão dentro da idade e do tamanho esperados, abrem sem erro (.tar.gz e .zip) e batem com o hash SHA-256. Dispara aviso por webhook quando algo falha.
-          </p>
-          <a href="https://github.com/marcosmproenca/backup-verify" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <h3>netbox-csv-sync</h3>
-            <span class="lang-tag">Python</span>
-          </div>
-          <p data-i18n="projects.p2">
-            Lê planilhas CSV de equipamentos, valida IPs e duplicidades, mostra alterações com --dry-run, gera inventário YAML para Ansible e sincroniza registros com a API do NetBox.
-          </p>
-          <a href="https://github.com/marcosmproenca/netbox-csv-sync" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <h3>log-triage</h3>
-            <span class="lang-tag">Python</span>
-          </div>
-          <p data-i18n="projects.p3">
-            Analisa logs de Linux, Nginx, Docker e Zabbix, agrupa falhas conhecidas (falta de memória, disco cheio, queda de agente, 5xx, SSH e certificados) e gera relatório em Markdown ou JSON.
-          </p>
-          <a href="https://github.com/marcosmproenca/log-triage" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <h3>site-comercial-base</h3>
-            <span class="lang-tag">HTML / CSS / JS</span>
-          </div>
-          <p data-i18n="projects.p4">
-            Modelo leve de site para negócios locais e prestadores de serviço, com textos centralizados em um único arquivo, formulário pronto para webhook e link direto para WhatsApp.
-          </p>
-          <div class="card-links">
-            <a href="https://marcosmproenca.github.io/site-comercial-base/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewDemo">Ver demo</a>
-            <a href="https://github.com/marcosmproenca/site-comercial-base" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <h3>orcamento-simples</h3>
-            <span class="lang-tag">HTML / CSS / JS</span>
-          </div>
-          <p data-i18n="projects.p5">
-            Gerador de orçamento e proposta comercial no navegador, com cálculo automático em centavos, rascunhos salvos localmente e impressão limpa em PDF.
-          </p>
-          <div class="card-links">
-            <a href="https://marcosmproenca.github.io/orcamento-simples/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewDemo">Ver demo</a>
-            <a href="https://github.com/marcosmproenca/orcamento-simples" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <h3>painel-sla-csv</h3>
-            <span class="lang-tag">HTML / CSS / JS</span>
-          </div>
-          <p data-i18n="projects.p6">
-            Painel de indicadores e SLA a partir de arquivos CSV de chamados. Filtros por período, equipe e status, gráficos locais e exportação de resumo sem enviar dados para servidor.
-          </p>
-          <div class="card-links">
-            <a href="https://marcosmproenca.github.io/painel-sla-csv/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewDemo">Ver demo</a>
-            <a href="https://github.com/marcosmproenca/painel-sla-csv" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <h3>agendamento-zap</h3>
-            <span class="lang-tag">HTML / CSS / JS</span>
-          </div>
-          <p data-i18n="projects.p7">
-            Página de pedido de agendamento configurada em um único arquivo config.js. Permite escolher serviço, data e horário e abre o WhatsApp com a mensagem preenchida.
-          </p>
-          <div class="card-links">
-            <a href="https://marcosmproenca.github.io/agendamento-zap/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewDemo">Ver demo</a>
-            <a href="https://github.com/marcosmproenca/agendamento-zap" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <h3>calc-subrede</h3>
-            <span class="lang-tag">HTML / CSS / JS</span>
-          </div>
-          <p data-i18n="projects.p8">
-            Calculadora IPv4/CIDR com divisor de sub-redes e visualização binária, junto de um checklist de manutenção de rede e servidor exportável em Markdown ou PDF.
-          </p>
-          <div class="card-links">
-            <a href="https://marcosmproenca.github.io/calc-subrede/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewDemo">Ver demo</a>
-            <a href="https://github.com/marcosmproenca/calc-subrede" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
-          </div>
-        </article>
       </div>
     </section>
+
+    <!-- FACTS + PROJECTS -->
+    <div class="band band-alt">
+      <section class="facts-section" aria-label="Resumo">
+        <div class="container">
+          <dl class="facts">
+            <div class="fact-card">
+              <dt data-i18n="facts.k1">Experiência</dt>
+              <dd data-i18n="facts.v1">7+ anos em produção</dd>
+            </div>
+            <div class="fact-card">
+              <dt data-i18n="facts.k2">Escala</dt>
+              <dd data-i18n="facts.v2">15.000+ ativos gerenciados</dd>
+            </div>
+            <div class="fact-card">
+              <dt data-i18n="facts.k3">Idiomas</dt>
+              <dd data-i18n="facts.v3">Português e Inglês (escrita/leitura)</dd>
+            </div>
+            <div class="fact-card">
+              <dt data-i18n="facts.k4">Atuação</dt>
+              <dd data-i18n="facts.v4">Projetos fechados ou contratos</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2 data-i18n="projects.title">Projetos</h2>
+            <p data-i18n="projects.subtitle">Código público, direto ao ponto e com testes automatizados no GitHub.</p>
+          </div>
+
+          <div class="grid-2">
+            <article class="card card-elevated">
+              <div class="card-top">
+                <h3>backup-verify</h3>
+                <span class="lang-tag">Python</span>
+              </div>
+              <p data-i18n="projects.p1">
+                Verifica se arquivos de backup existem, estão dentro da idade e do tamanho esperados, abrem sem erro (.tar.gz e .zip) e batem com o hash SHA-256. Dispara aviso por webhook quando algo falha.
+              </p>
+              <div class="card-links">
+                <a href="https://github.com/marcosmproenca/backup-verify" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
+              </div>
+            </article>
+
+            <article class="card card-elevated">
+              <div class="card-top">
+                <h3>netbox-csv-sync</h3>
+                <span class="lang-tag">Python</span>
+              </div>
+              <p data-i18n="projects.p2">
+                Lê planilhas CSV de equipamentos, valida IPs e duplicidades, mostra alterações com --dry-run, gera inventário YAML para Ansible e sincroniza registros com a API do NetBox.
+              </p>
+              <div class="card-links">
+                <a href="https://github.com/marcosmproenca/netbox-csv-sync" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
+              </div>
+            </article>
+
+            <article class="card card-elevated">
+              <div class="card-top">
+                <h3>log-triage</h3>
+                <span class="lang-tag">Python</span>
+              </div>
+              <p data-i18n="projects.p3">
+                Analisa logs de Linux, Nginx, Docker e Zabbix, agrupa falhas conhecidas (falta de memória, disco cheio, queda de agente, 5xx, SSH e certificados) e gera relatório em Markdown ou JSON.
+              </p>
+              <div class="card-links">
+                <a href="https://github.com/marcosmproenca/log-triage" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewRepo">Ver repositório</a>
+              </div>
+            </article>
+
+            <article class="card card-elevated">
+              <div class="card-top">
+                <h3>site-comercial-base</h3>
+                <span class="lang-tag">HTML / CSS / JS</span>
+              </div>
+              <p data-i18n="projects.p4">
+                Modelo leve de site para negócios locais e prestadores de serviço, com textos centralizados em um único arquivo, formulário pronto para webhook e link direto para WhatsApp.
+              </p>
+              <div class="card-links">
+                <a href="https://marcosmproenca.github.io/site-comercial-base/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewDemo">Ver demo</a>
+                <a href="https://github.com/marcosmproenca/site-comercial-base" target="_blank" rel="noopener noreferrer" class="text-link link-subtle" data-i18n="projects.viewRepo">Ver repositório</a>
+              </div>
+            </article>
+
+            <article class="card card-elevated">
+              <div class="card-top">
+                <h3>orcamento-simples</h3>
+                <span class="lang-tag">HTML / CSS / JS</span>
+              </div>
+              <p data-i18n="projects.p5">
+                Gerador de orçamento e proposta comercial no navegador, com cálculo automático em centavos, rascunhos salvos localmente e impressão limpa em PDF.
+              </p>
+              <div class="card-links">
+                <a href="https://marcosmproenca.github.io/orcamento-simples/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewDemo">Ver demo</a>
+                <a href="https://github.com/marcosmproenca/orcamento-simples" target="_blank" rel="noopener noreferrer" class="text-link link-subtle" data-i18n="projects.viewRepo">Ver repositório</a>
+              </div>
+            </article>
+
+            <article class="card card-elevated">
+              <div class="card-top">
+                <h3>painel-sla-csv</h3>
+                <span class="lang-tag">HTML / CSS / JS</span>
+              </div>
+              <p data-i18n="projects.p6">
+                Painel de indicadores e SLA a partir de arquivos CSV de chamados. Filtros por período, equipe e status, gráficos locais e exportação de resumo sem enviar dados para servidor.
+              </p>
+              <div class="card-links">
+                <a href="https://marcosmproenca.github.io/painel-sla-csv/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewDemo">Ver demo</a>
+                <a href="https://github.com/marcosmproenca/painel-sla-csv" target="_blank" rel="noopener noreferrer" class="text-link link-subtle" data-i18n="projects.viewRepo">Ver repositório</a>
+              </div>
+            </article>
+
+            <article class="card card-elevated">
+              <div class="card-top">
+                <h3>agendamento-zap</h3>
+                <span class="lang-tag">HTML / CSS / JS</span>
+              </div>
+              <p data-i18n="projects.p7">
+                Página de pedido de agendamento configurada em um único arquivo config.js. Permite escolher serviço, data e horário e abre o WhatsApp com a mensagem preenchida.
+              </p>
+              <div class="card-links">
+                <a href="https://marcosmproenca.github.io/agendamento-zap/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewDemo">Ver demo</a>
+                <a href="https://github.com/marcosmproenca/agendamento-zap" target="_blank" rel="noopener noreferrer" class="text-link link-subtle" data-i18n="projects.viewRepo">Ver repositório</a>
+              </div>
+            </article>
+
+            <article class="card card-elevated">
+              <div class="card-top">
+                <h3>calc-subrede</h3>
+                <span class="lang-tag">HTML / CSS / JS</span>
+              </div>
+              <p data-i18n="projects.p8">
+                Calculadora IPv4/CIDR com divisor de sub-redes e visualização binária, junto de um checklist de manutenção de rede e servidor exportável em Markdown ou PDF.
+              </p>
+              <div class="card-links">
+                <a href="https://marcosmproenca.github.io/calc-subrede/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.viewDemo">Ver demo</a>
+                <a href="https://github.com/marcosmproenca/calc-subrede" target="_blank" rel="noopener noreferrer" class="text-link link-subtle" data-i18n="projects.viewRepo">Ver repositório</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
 
     <!-- SERVICES -->
-    <section id="services" class="section">
-      <div class="section-head">
-        <h2 data-i18n="services.title">Serviços</h2>
-        <p data-i18n="services.subtitle">Escopo claro antes de começar, comunicação direta por escrito e entrega testada.</p>
-      </div>
+    <section id="services" class="section band-base">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="services.title">Serviços</h2>
+          <p data-i18n="services.subtitle">Escopo claro antes de começar, comunicação direta por escrito e entrega testada.</p>
+        </div>
 
-      <div class="grid-3">
-        <article class="card">
-          <h3 data-i18n="services.s1Title">Sites e formulários</h3>
-          <p data-i18n="services.s1Desc">Páginas comerciais, portfólios e formulários de contato ligados a e-mail, planilha ou WhatsApp, hospedados sem custo de servidor.</p>
-        </article>
+        <div class="grid-3">
+          <article class="card card-soft">
+            <h3 data-i18n="services.s1Title">Sites e formulários</h3>
+            <p data-i18n="services.s1Desc">Páginas comerciais, portfólios e formulários de contato ligados a e-mail, planilha ou WhatsApp, hospedados sem custo de servidor.</p>
+          </article>
 
-        <article class="card">
-          <h3 data-i18n="services.s2Title">Automações e integrações</h3>
-          <p data-i18n="services.s2Desc">Conexão entre formulários, planilhas, CRM, Slack, Telegram e APIs usando Python, webhooks, n8n ou Make para cortar tarefa repetitiva.</p>
-        </article>
+          <article class="card card-soft">
+            <h3 data-i18n="services.s2Title">Automações e integrações</h3>
+            <p data-i18n="services.s2Desc">Conexão entre formulários, planilhas, CRM, Slack, Telegram e APIs usando Python, webhooks, n8n ou Make para cortar tarefa repetitiva.</p>
+          </article>
 
-        <article class="card">
-          <h3 data-i18n="services.s3Title">Relatórios e painéis</h3>
-          <p data-i18n="services.s3Desc">Scripts para limpar e consolidar dados (Python/SQL) e painéis em Power BI ou Grafana para acompanhar indicadores e SLAs.</p>
-        </article>
+          <article class="card card-soft">
+            <h3 data-i18n="services.s3Title">Relatórios e painéis</h3>
+            <p data-i18n="services.s3Desc">Scripts para limpar e consolidar dados (Python/SQL) e painéis em Power BI ou Grafana para acompanhar indicadores e SLAs.</p>
+          </article>
 
-        <article class="card">
-          <h3 data-i18n="services.s4Title">Backup e monitoramento</h3>
-          <p data-i18n="services.s4Desc">Rotinas de backup com checagem de integridade, coleta de logs e monitoramento com Zabbix, proxies e alertas objetivos.</p>
-        </article>
+          <article class="card card-soft">
+            <h3 data-i18n="services.s4Title">Backup e monitoramento</h3>
+            <p data-i18n="services.s4Desc">Rotinas de backup com checagem de integridade, coleta de logs e monitoramento com Zabbix, proxies e alertas objetivos.</p>
+          </article>
 
-        <article class="card">
-          <h3 data-i18n="services.s5Title">Servidores, Docker e redes</h3>
-          <p data-i18n="services.s5Desc">Configuração de servidores Linux/Windows, serviços em Docker, VPN, Cisco, Fortinet, rotinas com GitHub Actions e documentação.</p>
-        </article>
+          <article class="card card-soft">
+            <h3 data-i18n="services.s5Title">Servidores, Docker e redes</h3>
+            <p data-i18n="services.s5Desc">Configuração de servidores Linux/Windows, serviços em Docker, VPN, Cisco, Fortinet, rotinas com GitHub Actions e documentação.</p>
+          </article>
 
-        <article class="card">
-          <h3 data-i18n="services.s6Title">Inventário e Ansible/NetBox</h3>
-          <p data-i18n="services.s6Desc">Organização de ativos no NetBox e automação de tarefas recorrentes com Ansible e AWX em ambientes com dezenas ou milhares de hosts.</p>
-        </article>
+          <article class="card card-soft">
+            <h3 data-i18n="services.s6Title">Inventário e Ansible/NetBox</h3>
+            <p data-i18n="services.s6Desc">Organização de ativos no NetBox e automação de tarefas recorrentes com Ansible e AWX em ambientes com dezenas ou milhares de hosts.</p>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- EXPERIENCE -->
-    <section id="experience" class="section">
-      <div class="section-head">
-        <h2 data-i18n="exp.title">Experiência e formação</h2>
-      </div>
-
-      <div class="exp-layout">
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="tl-head">
-              <h3 data-i18n="exp.r1Role">Analista de TI Sênior</h3>
-              <span class="tl-date">2024 – Presente</span>
-            </div>
-            <p class="tl-sector" data-i18n="exp.r1Sector">Tecnologia e Segurança Eletrônica</p>
-            <p class="muted" data-i18n="exp.r1Desc">Automação e inventário de mais de 15.000 ativos com NetBox e AWX/Ansible, monitoramento com Zabbix e Grafana, Docker, rotinas de backup e scripts em Python e PowerShell.</p>
-          </article>
-
-          <article class="timeline-item">
-            <div class="tl-head">
-              <h3 data-i18n="exp.r2Role">Analista de Infraestrutura Field</h3>
-              <span class="tl-date">2023 – 2024</span>
-            </div>
-            <p class="tl-sector" data-i18n="exp.r2Sector">Serviços de TI Multi-cliente</p>
-            <p class="muted" data-i18n="exp.r2Desc">Atendimento e diagnóstico em redes LAN/WAN/VPN, Windows Server, roteadores Cisco, firewalls Fortinet e telefonia IP.</p>
-          </article>
-
-          <article class="timeline-item">
-            <div class="tl-head">
-              <h3 data-i18n="exp.r3Role">Técnico de Data Center</h3>
-              <span class="tl-date">2024</span>
-            </div>
-            <p class="tl-sector" data-i18n="exp.r3Sector">Infraestrutura de Missão Crítica</p>
-            <p class="muted" data-i18n="exp.r3Desc">Operação de servidores e storages, rotinas de segurança física e lógica e apoio em expansão de capacidade.</p>
-          </article>
-
-          <article class="timeline-item">
-            <div class="tl-head">
-              <h3 data-i18n="exp.r4Role">Analista de Processos de TI</h3>
-              <span class="tl-date">2019 – 2023</span>
-            </div>
-            <p class="tl-sector" data-i18n="exp.r4Sector">Operações Corporativas de TI</p>
-            <p class="muted" data-i18n="exp.r4Desc">Indicadores e SLAs no Power BI, documentação operacional (runbooks), ITIL, Active Directory e suporte corporativo (SAP/Citrix).</p>
-          </article>
+    <section id="experience" class="section band-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="exp.title">Experiência e formação</h2>
         </div>
 
-        <aside class="aside-stack">
-          <div class="card">
-            <h3 data-i18n="stack.title">Tecnologias</h3>
-            <ul class="plain-list">
-              <li>Python, Bash, PowerShell, SQL</li>
-              <li>HTML, CSS, JavaScript, REST APIs</li>
-              <li>n8n, Make, GitHub Actions</li>
-              <li>Linux, Windows Server, Docker</li>
-              <li>Ansible / AWX, NetBox, Terraform</li>
-              <li>Zabbix, Grafana, Power BI</li>
-              <li>VMware, Hyper-V, Proxmox</li>
-              <li>Azure AD / M365, Cisco, Fortinet</li>
-            </ul>
+        <div class="exp-layout">
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="tl-head">
+                <h3 data-i18n="exp.r1Role">Analista de TI Sênior</h3>
+                <span class="tl-date">2024 – Presente</span>
+              </div>
+              <p class="tl-sector" data-i18n="exp.r1Sector">Tecnologia e Segurança Eletrônica</p>
+              <p class="muted" data-i18n="exp.r1Desc">Automação e inventário de mais de 15.000 ativos com NetBox e AWX/Ansible, monitoramento com Zabbix e Grafana, Docker, rotinas de backup e scripts em Python e PowerShell.</p>
+            </article>
+
+            <article class="timeline-item">
+              <div class="tl-head">
+                <h3 data-i18n="exp.r2Role">Analista de Infraestrutura Field</h3>
+                <span class="tl-date">2023 – 2024</span>
+              </div>
+              <p class="tl-sector" data-i18n="exp.r2Sector">Serviços de TI Multi-cliente</p>
+              <p class="muted" data-i18n="exp.r2Desc">Atendimento e diagnóstico em redes LAN/WAN/VPN, Windows Server, roteadores Cisco, firewalls Fortinet e telefonia IP.</p>
+            </article>
+
+            <article class="timeline-item">
+              <div class="tl-head">
+                <h3 data-i18n="exp.r3Role">Técnico de Data Center</h3>
+                <span class="tl-date">2024</span>
+              </div>
+              <p class="tl-sector" data-i18n="exp.r3Sector">Infraestrutura de Missão Crítica</p>
+              <p class="muted" data-i18n="exp.r3Desc">Operação de servidores e storages, rotinas de segurança física e lógica e apoio em expansão de capacidade.</p>
+            </article>
+
+            <article class="timeline-item">
+              <div class="tl-head">
+                <h3 data-i18n="exp.r4Role">Analista de Processos de TI</h3>
+                <span class="tl-date">2019 – 2023</span>
+              </div>
+              <p class="tl-sector" data-i18n="exp.r4Sector">Operações Corporativas de TI</p>
+              <p class="muted" data-i18n="exp.r4Desc">Indicadores e SLAs no Power BI, documentação operacional (runbooks), ITIL, Active Directory e suporte corporativo (SAP/Citrix).</p>
+            </article>
           </div>
 
-          <div class="card">
-            <h3 data-i18n="edu.title">Formação</h3>
-            <p>Estácio — <span data-i18n="edu.degree">Bacharelado em Ciência da Computação</span></p>
-          </div>
+          <aside class="aside-stack">
+            <div class="card card-elevated aside-card">
+              <h3 data-i18n="stack.title">Tecnologias</h3>
+              <ul class="plain-list">
+                <li>Python, Bash, PowerShell, SQL</li>
+                <li>HTML, CSS, JavaScript, REST APIs</li>
+                <li>n8n, Make, GitHub Actions</li>
+                <li>Linux, Windows Server, Docker</li>
+                <li>Ansible / AWX, NetBox, Terraform</li>
+                <li>Zabbix, Grafana, Power BI</li>
+                <li>VMware, Hyper-V, Proxmox</li>
+                <li>Azure AD / M365, Cisco, Fortinet</li>
+              </ul>
+            </div>
 
-          <div class="card">
-            <h3 data-i18n="cert.title">Certificações</h3>
-            <ul class="plain-list">
-              <li>Dahua DHSE-Pro / DHSP / DHSA</li>
-              <li>Treinamento SAP ABAP, HR/HCM, PP, SD e MM</li>
-              <li>Gestão de Equipes Virtuais</li>
-            </ul>
-          </div>
-        </aside>
+            <div class="card card-elevated aside-card">
+              <h3 data-i18n="edu.title">Formação</h3>
+              <p>Estácio — <span data-i18n="edu.degree">Bacharelado em Ciência da Computação</span></p>
+            </div>
+
+            <div class="card card-elevated aside-card">
+              <h3 data-i18n="cert.title">Certificações</h3>
+              <ul class="plain-list">
+                <li>Dahua DHSE-Pro / DHSP / DHSA</li>
+                <li>Treinamento SAP ABAP, HR/HCM, PP, SD e MM</li>
+                <li>Gestão de Equipes Virtuais</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
       </div>
     </section>
 
     <!-- CONTACT -->
-    <section id="contact" class="section">
-      <div class="contact-card">
-        <div>
-          <h2 data-i18n="contact.title">Contato</h2>
-          <p class="muted" data-i18n="contact.subtitle">Prefiro comunicação por texto (e-mail, WhatsApp ou LinkedIn). Me envie o problema ou o objetivo do projeto e retorno com prazo e estimativa.</p>
-        </div>
-        <div class="contact-actions">
-          <button class="btn btn-primary" id="copyEmailBtn">marcosm.proenca@icloud.com</button>
-          <a href="https://wa.me/5541988034675" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp</a>
-          <a href="https://www.linkedin.com/in/marcosdeproenca/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
-          <a href="https://github.com/marcosmproenca" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+    <section id="contact" class="section band-base contact-section">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <h2 data-i18n="contact.title">Contato</h2>
+            <p class="muted" data-i18n="contact.subtitle">Prefiro comunicação por texto (e-mail, WhatsApp ou LinkedIn). Me envie o problema ou o objetivo do projeto e retorno com prazo e estimativa.</p>
+          </div>
+          <div class="contact-actions">
+            <button type="button" class="btn btn-primary btn-email" id="copyEmailBtn">marcosm.proenca@icloud.com</button>
+            <div class="contact-links">
+              <a href="https://wa.me/5541988034675" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp</a>
+              <a href="https://www.linkedin.com/in/marcosdeproenca/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+              <a href="https://github.com/marcosmproenca" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
